@@ -16,7 +16,7 @@
 ## Screenshots / GIFs 
 <p align="center">
   <img src="Docs/deadpool.gif" width="300">
-  <img src="Docs/ImagenDeadpool.png" width="300">
+  <img src="Docs/ImagenDeadpool.png" width="250">
 </p>
 ---
 
